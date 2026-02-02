@@ -73,7 +73,7 @@
     "concurrently": "^9.1.2",
     "cross-fetch": "^4.0.0",
     "eciesjs": "^0.4.11",
-    "eslint": "^7.30.0",
+    "eslint": "^9.26.0",
     "eslint-config-prettier": "^8.3.0",
     "eslint-plugin-import": "^2.23.4",
     "eslint-plugin-jest": "^24.4.0",
